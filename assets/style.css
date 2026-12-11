@@ -1,0 +1,45 @@
+/* CSS básico: apenas layout, cores e legibilidade. */
+* { box-sizing: border-box; }
+body { margin: 0; background: #eef3f0; color: #233d39; font: 16px/1.65 Arial, sans-serif; }
+.wrapper { max-width: 1150px; margin: 30px auto; display: flex; background: white; border: 1px solid #d3e2dc; }
+.menu { width: 235px; flex-shrink: 0; padding: 30px 20px; background: #17443e; color: #e8f5ef; }
+.brand { color: white; text-decoration: none; font-size: 25px; font-weight: bold; }
+.brand-icon { color: #a5d6c5; }
+.tagline { font-size: 11px; letter-spacing: 2px; margin: 0 0 34px; }
+.menu ul { list-style: none; padding: 0; margin: 0; }
+.menu li { margin: 6px 0; }
+.menu li a { display: block; padding: 10px 12px; color: #e8f5ef; text-decoration: none; border-radius: 5px; }
+.menu li a:hover, .menu li a[aria-current="page"] { background: #2d6960; color: white; }
+.menu-note { margin-top: 40px; font-size: 12px; color: #c4e2d9; }
+.main { flex: 1; min-width: 0; }
+.header img { width: 100%; display: block; }
+.content { padding: 28px 36px 38px; min-height: 380px; }
+.eyebrow { font-size: 12px; letter-spacing: 2px; font-weight: bold; color: #217267; }
+h1 { font-size: 32px; line-height: 1.2; margin: 10px 0 20px; }
+h2 { font-size: 21px; margin: 26px 0 12px; }
+.services { display: grid; grid-template-columns: 1fr 1fr; list-style: none; padding: 0; gap: 10px; }
+.services li { padding: 15px; background: #f0f7f3; border-left: 3px solid #217267; }
+.button, button[type="submit"] { background: #217267; color: white; padding: 10px 16px; border: 1px solid #217267; border-radius: 4px; text-decoration: none; display: inline-block; font: inherit; cursor: pointer; }
+.secondary { color: #215d54; display: inline-block; padding: 10px 12px; }
+.footer { padding: 20px 36px; background: #e2eee8; font-size: 14px; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 470px; font-size: 14px; }
+caption { text-align: left; font-weight: bold; margin-bottom: 8px; }
+th, td { text-align: left; border: 1px solid #cbdcd4; padding: 10px; }
+thead th { background: #217267; color: white; }
+tbody tr:nth-child(even) { background: #f0f7f3; }
+blockquote { margin-left: 0; border-left: 4px solid #217267; padding: 10px 16px; background: #f0f7f3; }
+address { font-style: normal; }
+.map { width: 100%; border: 1px solid #cbdcd4; }
+fieldset { border: 1px solid #cbdcd4; padding: 18px; min-width: 0; }
+legend { font-weight: bold; }
+label { display: block; margin-top: 12px; font-weight: bold; }
+input, textarea { width: 100%; border: 1px solid #9bb9ac; padding: 10px; border-radius: 4px; font: inherit; background: white; color: #233d39; }
+textarea { resize: vertical; }
+.actions { margin-top: 16px; }
+.reset { background: white; color: #215d54; padding: 10px 16px; border: 1px solid #9bb9ac; border-radius: 4px; font: inherit; cursor: pointer; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #d59e47; outline-offset: 3px; }
+#status:empty { display: none; }
+#status { color: #17443e; font-weight: bold; }
+@media (max-width: 700px) { .wrapper { display: block; margin: 0; border: 0; } .menu { width: 100%; padding: 18px; } .tagline { margin-bottom: 8px; } .menu ul { display: flex; flex-wrap: wrap; } .menu li { margin: 0; } .menu-note { display: none; } .content, .footer { padding: 20px; } h1 { font-size: 26px; } .services { grid-template-columns: 1fr; } }

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Clínica Horizonte</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <nav class="menu" aria-label="Menu principal">
+            <a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">✚</span> Horizonte</a>
+            <p class="tagline">CLÍNICA INTEGRADA</p>
+            <ul><li><a href="index.html">Página principal</a></li>
+<li><a href="sobre.html">Sobre a clínica</a></li>
+<li><a href="horarios.html">Horário de atendimento</a></li>
+<li><a href="contato.html" aria-current="page">Contato</a></li></ul>
+            <p class="menu-note">Projeto acadêmico<br>Formação HTML · DIO</p>
+        </nav>
+        <div class="main">
+            <header class="header"><img src="assets/img/contato.svg" alt="Ilustração de envelope de contato"></header>
+            <main class="content" id="conteudo">
+                <p class="eyebrow">FALE CONOSCO</p>
+                <h1>Contato e localização</h1>
+                <p>Dados demonstrativos de uma clínica fictícia. Nenhum atendimento ou agendamento real é realizado neste site.</p>
+                <address><strong>Celular:</strong> (00) 00000-0000<br><strong>WhatsApp:</strong> (00) 00000-0000<br><strong>E-mail:</strong> contato@clinica.example<br><strong>Endereço de referência:</strong> Avenida Paulista, 1578, Bela Vista, São Paulo - SP, Brasil.<br><small>O mapa aponta um local público usado apenas como exemplo, não uma clínica.</small></address>
+                <h2>Localização ilustrativa</h2>
+                <iframe class="map" title="Google Maps: endereço público de referência na Avenida Paulista" src="https://maps.google.com/maps?q=Avenida%20Paulista%201578%20Sao%20Paulo%20Brasil&amp;output=embed" width="600" height="290" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                <h2>Envie uma mensagem</h2>
+                <p id="form-note">Formulário demonstrativo: não transmite nem armazena dados. Utilize informações fictícias.</p>
+                <form id="contact-form" aria-describedby="form-note">
+                    <fieldset><legend>Dados de contato</legend>
+                    <label for="nome">Nome</label><input id="nome" name="nome" type="text" required>
+                    <label for="email">E-mail</label><input id="email" name="email" type="email" required>
+                    <label for="assunto">Assunto</label><input id="assunto" name="assunto" type="text" required>
+                    <label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                    <div class="actions"><button type="submit" disabled id="send">Enviar</button> <button type="reset" class="reset">Limpar formulário</button></div>
+                    <p id="status" role="status"></p>
+                    </fieldset>
+                </form>
+                <noscript><p>O envio demonstrativo requer JavaScript. Nenhuma informação é enviada.</p></noscript>
+                <script src="assets/contact.js"></script>
+            </main>
+            <footer class="footer"><strong>Clínica Horizonte</strong><br>Celular: (00) 00000-0000 · WhatsApp: (00) 00000-0000<br>E-mail: contato@clinica.example<br><small>Clínica fictícia · Projeto acadêmico DIO · Dados ilustrativos.</small></footer>
+        </div>
+    </div>
+</body>
+</html>
